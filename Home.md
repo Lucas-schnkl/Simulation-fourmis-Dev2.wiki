@@ -33,11 +33,11 @@ Ce simulateur doit reproduire les mécanismes fondamentaux de la vie d’une col
 #### 1.1 Cahier des Charges
 *Exprime un besoin client de manière claire et précise.*
 
-[Lien vers le cahier des charges](./Cahier_des_charges.md)
+[(./Cahier_des_charges.md)](https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/wiki/cahier-des-charges)
 
 #### Fournir le texte de la conversation réalisée avec le chatbot !
 *Intégrer la conversation utilisée pour élaborer le cahier des charges. Il y  un bouton "partager en haut à gauche de la page de chat qui permet de télécharger la conversation.*  
-→ *[Échange avec le bot](./Echange_Bot.md)*
+→ *[(./Echange_Bot.md)](https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/wiki/Conversation-Chat)*
 
 ---
 
