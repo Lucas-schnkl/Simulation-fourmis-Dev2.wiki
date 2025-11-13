@@ -25,6 +25,15 @@ Des fonctionnalités secondaires optionnelles incluent l'ajustement des paramèt
 Contraintes Techniques
 Nous utiliserons le langage Python  avec une interface développée en Tkinter ou PyQt. Le logiciel doit être compatible avec Windows ou Linux, en utilisant des bibliothèques open-source. 
 # 6. Données, stockage et intégration
+Le simulateur centralisera et structurera les données selon trois axes principaux :
+
+•	Paramètres de simulation : toutes les valeurs initiales et réglages ajustables par l’utilisateur (nombre de fourmis par rôle, densité et renouvellement des sources de nourriture, vitesse d’évaporation des phéromones, fréquence des menaces, etc.) seront stockés dans des fichiers JSON. Cela permettra une lecture et une modification simples avant le lancement de la simulation et garantira la reproductibilité des expériences.
+
+•	Données dynamiques en mémoire : les positions et états des fourmis, les concentrations de phéromones, la quantité de nourriture dans le nid et les interactions défensives seront maintenues en mémoire pour assurer un affichage en temps réel et une mise à jour continue des statistiques. Ces données serviront également à alimenter les calculs de comportement collectif et de diffusion des phéromones.
+
+•	Rapports et historiques de simulation : à la fin de chaque simulation, un fichier de rapport sera généré automatiquement au format CSV ou JSON, regroupant les informations clés : population par rôle, quantité de nourriture collectée, évolution des phéromones, incidents défensifs, et autres événements pertinents. Un historique des simulations pourra être conservé pour comparer différents scénarios ou analyser les effets des paramètres modifiés.
+
+L’architecture des données sera conçue pour être modulaire, permettant l’ajout futur de nouvelles espèces de fourmis, comportements, ou paramètres environnementaux sans modification majeure du code existant. Le stockage restera local, assurant la portabilité et la simplicité d’utilisation sur Windows et Linux, sans nécessiter de bases de données externes ou de connexion réseau.
 
 # 7. Livrables et échéances
 Seront attendus à la fin du projet : le code source complet et commenté, le rapport de la simulation sous format JSON ou CSV ainsi qu’un manuel d’explication simple permettant de lancer, de pauser et d’arrêter la simulation.
