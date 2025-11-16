@@ -28,7 +28,7 @@
 
 ### 3. Séance 1 — Base OO
 *Principes orienté-objet : définir, instancier et utiliser.*  
-*→ Ajouter le lien GitHub correspondant.*
+https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/blob/main/fourmis.py
 
 ### 4. Séance 2 — @property
 *@property : utilisation des getters et setters.*  
@@ -36,7 +36,8 @@
 
 ### 5. Séance 2 — Containers
 *Structures de données en Python (listes, dictionnaires, ensembles, tuples…).*  
-https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/blob/main/fourmis.py
+*→ Ajouter le lien GitHub correspondant.*
+
 
 ### 6. Séance 2 — Exception
 *Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.*  
