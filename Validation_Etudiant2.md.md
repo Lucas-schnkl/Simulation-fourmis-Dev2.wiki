@@ -29,6 +29,7 @@
 ### 3. Séance 1 — Base OO
 *Principes orienté-objet : définir, instancier et utiliser.*  
 Nid.py + certaines fonctions dans fourmis + la gestion des phéromones et nourriture
+https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/blob/main/nid.py
 
 ### 4. Séance 2 — @property
 *@property : utilisation des getters et setters.*  
