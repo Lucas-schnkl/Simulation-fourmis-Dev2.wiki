@@ -28,11 +28,11 @@
 
 ### 3. Séance 1 — Base OO
 *Principes orienté-objet : définir, instancier et utiliser.*  
-*→ Ajouter le lien GitHub correspondant.*
+*https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/blob/main_V2/predateur.py*
 
 ### 4. Séance 2 — @property
 *@property : utilisation des getters et setters.*  
-*→ Ajouter le lien GitHub correspondant.*
+*https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/blob/main_V2/predateur.py*
 
 ### 5. Séance 2 — Containers
 *Structures de données en Python (listes, dictionnaires, ensembles, tuples…).*  
@@ -40,7 +40,7 @@
 
 ### 6. Séance 2 — Exception
 *Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.*  
-*→ Ajouter le lien GitHub correspondant.*
+*https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/blob/main_V2/fonctions_utilitaires.py (la fonction "recharger")*
 
 ### 7. Séance 2 — Avancé
 *Utilisation d’au moins trois fonctionnalités parmi :*  
@@ -58,7 +58,7 @@
 ### 8. Séance 3 — Spécifications et tests unitaires
 *Deux spécifications bien rédigées.*  
 *Deux tests unitaires pertinents.*  
-*→ Ajouter le lien GitHub correspondant.*
+*https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/blob/main_V2/test_unitaires.py (les tests unitaires de la classe "TestSourcceNourriture")*
 
 ---
 
@@ -103,4 +103,4 @@
 
 ---
 
-*Dernière mise à jour : [date]*
+*Dernière mise à jour : 15-12-2025*
