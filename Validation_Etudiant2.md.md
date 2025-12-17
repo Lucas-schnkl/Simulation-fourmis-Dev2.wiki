@@ -24,7 +24,7 @@
 
 ### 2. Séance 1 — Diagramme UML
 *À quelles parties du diagramme de classes avez-vous collaboré ?*  
-*(Contenu et qualité suffisants.)*
+je me suis occupé de la classe fourmis et prédatuers
 
 ---
 
