@@ -89,7 +89,7 @@ Et pour l'organisation, on s'est organisé via des messages de groupes pour savo
 - *utilisation de branches*  
 - *autres éléments pertinents*
 
-
+J'ai essayer de mettre brièvement les modifications des fichiers comme nom de commit pour que les modifications soit directement compréhensibles, j'ai 66 commits sur le projets (beaucoup sont des très petites modifications et des suppressions de fichiers inutilisés). Pour ce qui est des branches, on a créer 2 branches en plus de la principale pour les 2 version du projet.
 
 ---
 
