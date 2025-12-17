@@ -24,7 +24,9 @@
 ## Concevoir et modéliser une solution sur base d’un cahier des charges
 
 ### 2. Séance 1 — Diagramme UML
-*À quelles parties du diagramme de classes avez-vous collaboré ?*  
+*À quelles parties du diagramme de classes avez-vous collaboré ?*
+
+    Pour l'uml, je me suis surtout occupé de mettre en relation les différentes classes. J'ai également un peu aider aux autres aspects car l'uml à été réalisé en groupe.
 *(Contenu et qualité suffisants.)*
 
 ---
