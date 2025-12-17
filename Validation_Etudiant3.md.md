@@ -15,6 +15,7 @@
 *(Contenu et qualité suffisants.)*
 
 Le cahier des charges a été fait en groupe mais je me suis concentré sur les points 7 et 8 et la remise au propre.
+
 ---
 
 ## Concevoir et modéliser une solution sur base d’un cahier des charges
@@ -22,6 +23,8 @@ Le cahier des charges a été fait en groupe mais je me suis concentré sur les 
 ### 2. Séance 1 — Diagramme UML
 *À quelles parties du diagramme de classes avez-vous collaboré ?*  
 *(Contenu et qualité suffisants.)*
+
+J'ai fais les classes SourceNourriture, Environnement et Nid
 
 ---
 
