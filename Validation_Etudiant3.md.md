@@ -32,16 +32,19 @@ https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/blob/main/fourmis.py
 
 ### 4. Séance 2 — @property
 *@property : utilisation des getters et setters.*  
-*→ Ajouter le lien GitHub correspondant.*
+https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/commit/f36a5dcc7e5c53e278ffa253d4bc3a105e533950
 
 ### 5. Séance 2 — Containers
 *Structures de données en Python (listes, dictionnaires, ensembles, tuples…).*  
-*→ Ajouter le lien GitHub correspondant.*
-
+https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/commit/b7cb333ae8d2066bebf7a5d17ccd3241e9c75508
+self.nid = None
+self.sources = [] # liste de toutes les sources de nourritures
+self.fourmis = [] # liste de toutes les fourmis
+self.predateurs = [] #liste de tous les prédateurs
 
 ### 6. Séance 2 — Exception
 *Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.*  
-*→ Ajouter le lien GitHub correspondant.*
+https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/commit/48e3f1be152fc67e883f7fcfc466a66f7590e6c3
 
 ### 7. Séance 2 — Avancé
 *Utilisation d’au moins trois fonctionnalités parmi :*  
