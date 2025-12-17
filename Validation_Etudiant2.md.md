@@ -125,4 +125,4 @@ Utilisation de branches : Pour le moment, tout est centralisé sur la branche pr
 
 ---
 
-*Dernière mise à jour : [date]*
+*Dernière mise à jour : [17/12/2025]*
