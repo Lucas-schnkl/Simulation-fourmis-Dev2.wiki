@@ -73,15 +73,14 @@ https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/blob/main_V2/test_unitai
 
 ### 9. Séance 3 — Participation
 *Expliquer votre apport dans le projet :*  
-- *en pratique*  
-- *dans l’organisation*
+- *En pratique, j'ai surtout coder et réparer des bugs. J'ai également poser les bases pour l'interface graphique.*  
+- *Dans l'organisation, j'ai beaucoup commenter les codes pour faciliter sa comprehension par d'autres développers. J'ai également participer à toutes les séances de développement (en présentiel comme en distanciel)*
 
 ### 10. Séance 3 — Git
 *Expliquer votre usage de Git :*  
-- *format de noms de commits*  
-- *nombre de commits*  
-- *utilisation de branches*  
-- *autres éléments pertinents*
+- *J'ai un maximum essayer de faire des petits commit / de taille moyenne pour éviter les conflits et faciliter les retours en arrière en cas de bug. Je leur ai également mis des nom clair pour faciliter la compréhension*  
+- *Pour ce projet, j'ai fait 20 commits au total*  
+- *Pour ce projet nous avons utiliser le main à la base, puis nous avons crée des branches pour éviter de casser notre V1 (pour l'instant nous travaillons toujours dans le main_V2)*  
 
 ---
 
@@ -110,4 +109,4 @@ https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/blob/main_V2/test_unitai
 
 ---
 
-*Dernière mise à jour : 15-12-2025*
+*Dernière mise à jour : 17-12-2025*
