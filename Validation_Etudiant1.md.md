@@ -50,14 +50,13 @@ https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/blob/main_V2/fonctions_u
 ### 7. Séance 2 — Avancé
 *Utilisation d’au moins trois fonctionnalités parmi :*  
 - *expressions régulières*  
-- *filtres et maps*  
-*→ https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/blob/main_V2/predateur.py (2ème ligne de la fonction "confrontation")*
+- *filtres et maps*
+  *→ https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/blob/main_V2/predateur.py (2ème ligne de la fonction "confrontation")*
 - *fonctions lambda*
-*→ https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/blob/main_V2/predateur.py (2ème ligne de la fonction "confrontation")*  
+  *→ https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/blob/main_V2/predateur.py (2ème ligne de la fonction "confrontation")*  
 - *générateurs (hors property)*  
 - *décorateurs*
-*→ https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/blob/main_V2/environnement.py (fonction fourmis_type)*  
-*→ Ajouter trois liens GitHub correspondant.*
+  *→ https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/blob/main_V2/environnement.py (fonction fourmis_type)*  
 
 ---
 
