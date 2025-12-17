@@ -48,7 +48,8 @@ liste des déplacement dans la variable "voisins"
 
 ### 6. Séance 2 — Exception
 *Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.*  
-*→ Ajouter le lien GitHub correspondant.* a ajouter 
+sur les fonctions déplacement des fourmis
+(https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/commit/cc7cbc2db79a48186cc52c54059723657dec5c1c) 
 
 ### 7. Séance 2 — Avancé
 *Utilisation d’au moins trois fonctionnalités parmi :*  
