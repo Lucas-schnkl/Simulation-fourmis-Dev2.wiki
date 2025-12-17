@@ -10,9 +10,13 @@
 ## Rédiger un cahier des charges fonctionnel
 
 ### 1. Séance 1 — Cahier des charges
-*Quelles parties du cahier des charges avez-vous rédigées ?*  
-*Les avez-vous relues, complétées et corrigées ?*  
-*(Contenu et qualité suffisants.)*
+*Quelles parties du cahier des charges avez-vous rédigées ?* 
+ 
+  je me suis occupé des parties 4-5-6 seulement le contenu et pas mis au propre 
+
+*Les avez-vous relues, complétées et corrigées ?* 
+
+  le cahier des charges à été réaliser en groupe en présentiel a 3
 
 ---
 
@@ -28,12 +32,12 @@
 
 ### 3. Séance 1 — Base OO
 *Principes orienté-objet : définir, instancier et utiliser.*  
-Nid.py + certaines fonctions dans fourmis + la gestion des phéromones et nourriture
-https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/blob/main/nid.py
+fourmis.py 
+https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/commit/1b6487035a7c3a1c9d7dc1a237dfda8a97f43aa8
 
 ### 4. Séance 2 — @property
 *@property : utilisation des getters et setters.*  
-*→ Ajouter le lien GitHub correspondant.*
+(https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/commit/1b6487035a7c3a1c9d7dc1a237dfda8a97f43aa8)
 
 ### 5. Séance 2 — Containers
 *Structures de données en Python (listes, dictionnaires, ensembles, tuples…).*  
