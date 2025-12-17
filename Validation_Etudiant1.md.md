@@ -12,11 +12,11 @@
 ### 1. Séance 1 — Cahier des charges
 *Quelles parties du cahier des charges avez-vous rédigées ?*  
 
-**Les parties du cahier des charges, dont je me suis occupé, sont le parties 1,2,3 (le contenu et non la rédaction).**
+      Les parties du cahier des charges, dont je me suis occupé, sont le parties 1,2,3 (le contenu et non la rédaction).
 
 *Les avez-vous relues, complétées et corrigées ?*
 
-** Globalement, le cahier des charges à été réalisé en groupe, chaque personne à s'est un peu occupé de tout les points**
+      Globalement, le cahier des charges à été réalisé en groupe, chaque personne à s'est un peu occupé de tout les points
 *(Contenu et qualité suffisants.)*
 
 ---
@@ -33,19 +33,19 @@
 
 ### 3. Séance 1 — Base OO
 *Principes orienté-objet : définir, instancier et utiliser.*  
-*https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/blob/main_V2/predateur.py*
+      https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/blob/main_V2/predateur.py
 
 ### 4. Séance 2 — @property
 *@property : utilisation des getters et setters.*  
-*https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/blob/main_V2/predateur.py*
+      https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/blob/main_V2/predateur.py
 
 ### 5. Séance 2 — Containers
 *Structures de données en Python (listes, dictionnaires, ensembles, tuples…).*  
-*https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/blob/main_V2/predateur.py (dans la classe prédateur : liste_predateurs)*
+      https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/blob/main_V2/predateur.py (dans la classe prédateur : liste_predateurs)
 
 ### 6. Séance 2 — Exception
 *Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.*  
-*https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/blob/main_V2/fonctions_utilitaires.py (la fonction "recharger")*
+      https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/blob/main_V2/fonctions_utilitaires.py (la fonction "recharger")
 
 ### 7. Séance 2 — Avancé
 *Utilisation d’au moins trois fonctionnalités parmi :*  
@@ -63,7 +63,7 @@
 ### 8. Séance 3 — Spécifications et tests unitaires
 *Deux spécifications bien rédigées.*  
 *Deux tests unitaires pertinents.*  
-*https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/blob/main_V2/test_unitaires.py (les tests unitaires de la classe "TestSourcceNourriture")*
+      https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/blob/main_V2/test_unitaires.py (les tests unitaires de la classe "TestSourcceNourriture")
 
 ---
 
