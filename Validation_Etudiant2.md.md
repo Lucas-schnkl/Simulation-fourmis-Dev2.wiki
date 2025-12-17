@@ -64,7 +64,7 @@ liste des déplacement dans la variable "voisins"
 ### 8. Séance 3 — Spécifications et tests unitaires
 *Deux spécifications bien rédigées.*  
 *Deux tests unitaires pertinents.*  
-*→ Ajouter le lien GitHub correspondant.*
+(https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/commit/5779ec21863f7575c0befbcbbc88221cadc460f5)
 
 ---
 
