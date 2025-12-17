@@ -11,8 +11,11 @@
 
 ### 1. Séance 1 — Cahier des charges
 *Quelles parties du cahier des charges avez-vous rédigées ?*  
+
 **Les parties du cahier des charges, dont je me suis occupé, sont le parties 1,2,3 (le contenu et non la rédaction).**
+
 *Les avez-vous relues, complétées et corrigées ?*
+
 ** Globalement, le cahier des charges à été réalisé en groupe, chaque personne à s'est un peu occupé de tout les points**
 *(Contenu et qualité suffisants.)*
 
