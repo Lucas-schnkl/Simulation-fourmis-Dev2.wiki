@@ -41,20 +41,21 @@ https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/commit/1b6487035a7c3a1c9
 
 ### 5. Séance 2 — Containers
 *Structures de données en Python (listes, dictionnaires, ensembles, tuples…).*  
-*→ Ajouter le lien GitHub correspondant.*
+
+liste des déplacement dans la variable "voisins"
+
+(https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/commit/1b6487035a7c3a1c9d7dc1a237dfda8a97f43aa8)
 
 ### 6. Séance 2 — Exception
 *Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.*  
-*→ Ajouter le lien GitHub correspondant.*
+*→ Ajouter le lien GitHub correspondant.* a ajouter 
 
 ### 7. Séance 2 — Avancé
 *Utilisation d’au moins trois fonctionnalités parmi :*  
-- *expressions régulières*  
 - *filtres et maps*  
 - *fonctions lambda*  
 - *générateurs (hors property)*  
-- *décorateurs*  
-*→ Ajouter trois liens GitHub correspondant.*
+(https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/commit/792d17572e7935a2e66a6db5e3711a0960217713)
 
 ---
 
