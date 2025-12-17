@@ -64,6 +64,7 @@ liste des déplacement dans la variable "voisins"
 ### 8. Séance 3 — Spécifications et tests unitaires
 *Deux spécifications bien rédigées.*  
 *Deux tests unitaires pertinents.*  
+testes pour fourmis.py
 (https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/commit/5779ec21863f7575c0befbcbbc88221cadc460f5)
 
 ---
@@ -72,15 +73,30 @@ liste des déplacement dans la variable "voisins"
 
 ### 9. Séance 3 — Participation
 *Expliquer votre apport dans le projet :*  
-- *en pratique*  
-- *dans l’organisation*
+Ce que j'ai apporté au projet :
+
+En pratique :
+
+Je me suis occupé de rendre le code plus propre et plus efficace, notamment en utilisant des outils comme filter et map pour gérer l'affichage des fourmis et des sources de nourriture sans alourdir le programme.
+
+J'ai aussi ajouté des contrôles de vitesse dans l'interface (via des fonctions lambda) pour que l'utilisateur puisse accélérer ou ralentir la simulation selon ses besoins.
+
+Pour garantir que tout fonctionne bien, j'ai mis en place des tests unitaires qui vérifient que les fourmis ne sortent pas de la carte et qu'elles déposent correctement les ressources au nid.
+
+Dans l’organisation :
+
+J'ai fait en sorte que l'on respecte les délais prévus dans le cahier des charges, en validant les bases du comportement des fourmis avant d'ajouter des options plus complexes.
+
+J'ai également veillé à bien structurer les classes (avec des décorateurs de propriété) pour que le code soit facile à comprendre si quelqu'un d'autre doit travailler dessus plus tard.
 
 ### 10. Séance 3 — Git
 *Expliquer votre usage de Git :*  
-- *format de noms de commits*  
-- *nombre de commits*  
-- *utilisation de branches*  
-- *autres éléments pertinents*
+
+Format de noms de commits : J'ai utilisé des noms courts et directs qui expliquent exactement le changement fait.
+
+Nombre de commits : J'ai pris l'habitude de faire des commits fréquents pour sauvegarder chaque petite avancée et pouvoir revenir en arrière facilement en cas de problème.
+
+Utilisation de branches : Pour le moment, tout est centralisé sur la branche principale (main_V2), mais le projet est découpé en plusieurs fichiers bien distincts, ce qui nous permettra de créer des branches séparées si on veut tester des fonctionnalités risquées sans tout casser.
 
 ---
 
