@@ -44,6 +44,8 @@ Ce simulateur doit reproduire les mécanismes fondamentaux de la vie d’une col
 ### 2. Concevoir et modéliser une solution sur base d’un cahier des charges
 
 #### 2.1 Diagrammes de classes
+<img width="845" height="788" alt="Uml" src="https://github.com/user-attachments/assets/67523579-ffe9-4e39-8fa6-c6d4bd62815d" />
+
 *(++) Les diagrammes UML sont corrects et répondent au besoin.*
 
 #### 2.2 EPIC / User stories
