@@ -47,6 +47,7 @@ https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/commit/f36a5dcc7e5c53e27
 
 ### 6. Séance 2 — Exception
 *Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.*  
+https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/commit/fb420bbdb27d2e36b41fec15e7e846ef7876e0e1
 
 ### 7. Séance 2 — Avancé
 *Utilisation d’au moins trois fonctionnalités parmi :*  
@@ -55,7 +56,8 @@ https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/commit/f36a5dcc7e5c53e27
 - *fonctions lambda*  
 - *générateurs (hors property)*  
 - *décorateurs*  
-*→ Ajouter trois liens GitHub correspondant.*
+https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/commit/933ef70284331999a94c592ee817a8f89dcf0fb5 (filter et générateur)
+https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/commit/fb420bbdb27d2e36b41fec15e7e846ef7876e0e1 (lambda)
 
 ---
 
@@ -65,6 +67,7 @@ https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/commit/f36a5dcc7e5c53e27
 *Deux spécifications bien rédigées.*  
 *Deux tests unitaires pertinents.*  
 *→ Ajouter le lien GitHub correspondant.*
+https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/commit/f6ce09d4ee91bd5052f0e54da3879ec74ee32460 (TestNid et TestEnvironnement)
 
 ---
 
@@ -85,6 +88,7 @@ Et pour l'organisation, on s'est organisé via des messages de groupes pour savo
 - *nombre de commits*
 - *utilisation de branches*  
 - *autres éléments pertinents*
+
 
 
 ---
