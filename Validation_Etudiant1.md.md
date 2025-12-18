@@ -92,7 +92,7 @@ J'ai également participer à toutes les séances de développement (en présent
 ### 10. Séance 3 — Git
 *Expliquer votre usage de Git :*  
 - *J'ai un maximum essayer de faire des petits commit / de taille moyenne pour éviter les conflits et faciliter les retours en arrière en cas de bug. Je leur ai également mis des nom clair pour faciliter la compréhension*  
-- *Pour ce projet, j'ai fait 20 commits au total*  
+- *Pour ce projet, j'ai fait 24 commits au total*  
 - *Pour ce projet nous avons utiliser le main à la base, puis nous avons crée des branches pour éviter de casser notre V1 (pour l'instant nous travaillons toujours dans le main_V2)*  
 
 ---
