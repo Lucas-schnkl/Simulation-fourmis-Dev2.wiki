@@ -56,9 +56,10 @@ https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/blob/main_V2/fonctions_u
   *→ https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/blob/main_V2/predateur.py (2ème ligne de la fonction "confrontation" (ligne 92))*
 - *fonctions lambda*
   *→ https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/blob/main_V2/predateur.py (3ème ligne de la fonction "confrontation" (ligne 93))*  
-- *générateurs (hors property)*  
+- *générateurs (hors property)*
+  *→ https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/blob/main_V2/environnement.py (fonction fourmis_type (ligne 152))*
 - *décorateurs*
-  *→ https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/blob/main_V2/environnement.py (fonction fourmis_type (ligne 152))*  
+
 
 ---
 
