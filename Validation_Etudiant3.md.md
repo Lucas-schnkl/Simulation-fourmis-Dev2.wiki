@@ -80,9 +80,9 @@ https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/commit/f6ce09d4ee91bd505
 - *en pratique*  
 - *dans l’organisation*
 
-Pour le côté pratique, j'ai fourni l'environnement dans lequel les phéromones y sont contenues ainsi que toutes les fourmis, les sources de nourritures, les prédateurs et le nid ce qui permet de faire le lien entre tous les éléments. Il permet également de gérer les phéromones (les déposer et les effacer) et d'ajouter/supprimer des éléments (fourmis, sources de nourriture) si besoins. J'ai aussi codé le nid pour lui permettre de s'agrandir et de générer des larves. 
+Pour le côté pratique, j'ai fourni l'environnement dans lequel les phéromones y sont contenues ainsi que toutes les fourmis, les sources de nourritures, les prédateurs et le nid ce qui permet de faire le lien entre tous les éléments. Il permet également de gérer les phéromones (les déposer et les effacer) et d'ajouter/supprimer des éléments (fourmis, sources de nourriture) si besoins. J'ai aussi codé le nid pour lui permettre de s'agrandir et de générer des larves. Et enfin, j'ai codé les sources de nourriture pour que les fourmis puissent y prendre de la nourriture un certain nombre de fois et disparaissent une fois vides.
 
-Et pour l'organisation, on s'est organisé via des messages de groupes pour savoir qui fait quoi.
+Niveau organisation, on s'est organisé via des messages de groupes pour savoir qui fait quoi.
 
 ### 10. Séance 3 — Git
 *Expliquer votre usage de Git :*  
@@ -120,4 +120,4 @@ J'ai essayer de mettre brièvement les modifications des fichiers comme nom de c
 
 ---
 
-*Dernière mise à jour : [date]*
+*Dernière mise à jour : 18/12/25*
