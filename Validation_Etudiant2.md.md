@@ -45,7 +45,7 @@ ligne 40
 
 liste des déplacement dans la variable "voisins"
 
-(https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/commit/1b6487035a7c3a1c9d7dc1a237dfda8a97f43aa8)
+(https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/commit/c2eaa4f4500f3bbe2985d71341e97a24c616f9e3)
 
 ### 6. Séance 2 — Exception
 *Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.*  
