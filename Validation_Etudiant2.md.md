@@ -51,7 +51,7 @@ ligne 107
 ### 6. Séance 2 — Exception
 *Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.*  
 sur les fonctions déplacement des fourmis
-(https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/commit/cc7cbc2db79a48186cc52c54059723657dec5c1c) 
+(https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/commit/cc7cbc2db79a48186cc52c54059723657dec5c1c) ligne 88
 
 ### 7. Séance 2 — Avancé
 *Utilisation d’au moins trois fonctionnalités parmi :*  
