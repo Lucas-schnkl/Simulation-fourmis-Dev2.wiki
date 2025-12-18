@@ -68,7 +68,7 @@ https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/blob/main_V2/fonctions_u
 ### 8. Séance 3 — Spécifications et tests unitaires
 *Deux spécifications bien rédigées.*  
 *Deux tests unitaires pertinents.*  
-https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/blob/main_V2/test_unitaires.py (les tests unitaires de la classe "TestSourceNourriture" (ligne 12 → ligne 39))
+https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/blob/main_V2/test_unitaires.py (les tests unitaires de la classe "TestSourceNourriture" (ligne 12 → ligne 61))
 
 ---
 
