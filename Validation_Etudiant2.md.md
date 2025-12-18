@@ -38,6 +38,7 @@ https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/commit/1b6487035a7c3a1c9
 ### 4. Séance 2 — @property
 *@property : utilisation des getters et setters.*  
 (https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/commit/1b6487035a7c3a1c9d7dc1a237dfda8a97f43aa8)
+ligne 40
 
 ### 5. Séance 2 — Containers
 *Structures de données en Python (listes, dictionnaires, ensembles, tuples…).*  
