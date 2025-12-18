@@ -36,12 +36,12 @@ https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/commit/f36a5dcc7e5c53e27
 
 ### 4. Séance 2 — @property
 *@property : utilisation des getters et setters.*  
-https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/commit/f36a5dcc7e5c53e278ffa253d4bc3a105e533950
+https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/commit/f36a5dcc7e5c53e278ffa253d4bc3a105e533950 (lignes 11 à 29 pour nid.py et 13 à 26 source_nourriture.py)
 
 
 ### 5. Séance 2 — Containers
 *Structures de données en Python (listes, dictionnaires, ensembles, tuples…).*  
-https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/commit/f36a5dcc7e5c53e278ffa253d4bc3a105e533950
+https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/commit/b7cb333ae8d2066bebf7a5d17ccd3241e9c75508 (lignes 17 à 26 et 28 à 31)
         
         self.nid = None
         self.sources = [] # liste de toutes les sources de nourritures
@@ -59,8 +59,8 @@ https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/commit/fb420bbdb27d2e36b
 - *fonctions lambda*  
 - *générateurs (hors property)*  
 - *décorateurs*  
-https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/commit/933ef70284331999a94c592ee817a8f89dcf0fb5 (filter et générateur)
-https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/commit/fb420bbdb27d2e36b41fec15e7e846ef7876e0e1 (lambda)
+https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/commit/933ef70284331999a94c592ee817a8f89dcf0fb5 (lambda et filter lignes 47 et 51)
+https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/commit/fb420bbdb27d2e36b41fec15e7e846ef7876e0e1 (lambda lignes 6 et 125)
 
 ---
 
@@ -69,7 +69,6 @@ https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/commit/fb420bbdb27d2e36b
 ### 8. Séance 3 — Spécifications et tests unitaires
 *Deux spécifications bien rédigées.*  
 *Deux tests unitaires pertinents.*  
-*→ Ajouter le lien GitHub correspondant.*
 https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/commit/f6ce09d4ee91bd5052f0e54da3879ec74ee32460 (TestNid et TestEnvironnement)
 
 ---
@@ -81,7 +80,7 @@ https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/commit/f6ce09d4ee91bd505
 - *en pratique*  
 - *dans l’organisation*
 
-Pour le côté pratique, j'ai fourni une partie de la base du projet en faisant les classes Nid, Environnement et Source_Nourriture en plus de travailler avec les autres sur l'ensemble du projet.
+Pour le côté pratique, j'ai fourni l'environnement dans lequel les phéromones y sont contenues ainsi que toutes les fourmis, les sources de nourritures, les prédateurs et le nid ce qui permet de faire le lien entre tous les éléments. Il permet également de gérer les phéromones (les déposer et les effacer) et d'ajouter/supprimer des éléments (fourmis, sources de nourriture) si besoins. J'ai aussi codé le nid pour lui permettre de s'agrandir et de générer des larves. 
 
 Et pour l'organisation, on s'est organisé via des messages de groupes pour savoir qui fait quoi.
 
