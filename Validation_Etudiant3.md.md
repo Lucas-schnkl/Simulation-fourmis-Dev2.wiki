@@ -24,7 +24,7 @@ Le cahier des charges a été fait en groupe mais je me suis concentré sur les 
 *À quelles parties du diagramme de classes avez-vous collaboré ?*  
 *(Contenu et qualité suffisants.)*
 
-J'ai fais les classes SourceNourriture, Environnement et Nid
+On a fait la plupart en groupe mais j'ai surtout participé aux classes SourceNourriture, Environnement et Nid
 
 ---
 
