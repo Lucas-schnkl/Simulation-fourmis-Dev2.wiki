@@ -68,7 +68,7 @@ https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/blob/main_V2/fonctions_u
 ### 8. Séance 3 — Spécifications et tests unitaires
 *Deux spécifications bien rédigées.*  
 *Deux tests unitaires pertinents.*  
-https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/blob/main_V2/test_unitaires.py (les tests unitaires de la classe "TestSourcceNourriture" (ligne 12 → ligne 39))
+https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/blob/main_V2/test_unitaires.py (les tests unitaires de la classe "TestSourceNourriture" (ligne 12 → ligne 39))
 
 ---
 
@@ -76,8 +76,18 @@ https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/blob/main_V2/test_unitai
 
 ### 9. Séance 3 — Participation
 *Expliquer votre apport dans le projet :*  
-- *En pratique, j'ai surtout coder et réparer des bugs. J'ai également poser les bases pour l'interface graphique.*  
-- *Dans l'organisation, j'ai beaucoup commenter les codes pour faciliter sa comprehension par d'autres développers. J'ai également participer à toutes les séances de développement (en présentiel comme en distanciel)*
+- *En pratique, j'ai réalisé le fichier "prédateurs.py", les tests unitaire de "source_nourriture" et sa correction grace à ces memes tests, l'interface dessinable et les boutons du GUI, la fonction "recharge" et "sauvegarde". J'ai également participier à l'uml et au cahier des charges comme dit ci-dessus*  
+- *Dans l'organisation, j'ai beaucoup commenter les codes pour faciliter sa comprehension par d'autres développers, par exemple pour cette fonction : 
+
+      def test_setter_compteur(self):
+        self.source_nourriture.compteur = 1                             #va jouer compteur avec pour agr 1. Donc on aura le compteur initialiser - 1
+        self.assertEqual(self.source_nourriture.compteur, 2)    # rep = 2 (nouv compteur)
+
+        self.source_nourriture.compteur = 2                             # nouv compteur - 2 -> déclenche regenerer()
+        # On vérifie que le compteur est maintenant une valeur de régénération (entre 5 et 15)
+        self.assertTrue(5 <= self.source_nourriture.compteur <= 15)
+
+J'ai également participer à toutes les séances de développement (en présentiel comme en distanciel)*
 
 ### 10. Séance 3 — Git
 *Expliquer votre usage de Git :*  
