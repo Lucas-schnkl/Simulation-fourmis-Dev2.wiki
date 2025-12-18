@@ -43,7 +43,7 @@ https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/blob/main_V2/predateur.p
 
 ### 5. Séance 2 — Containers
 *Structures de données en Python (listes, dictionnaires, ensembles, tuples…).*  
-https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/blob/main_V2/predateur.py (dans la classe prédateur : liste_predateurs  (ligne 6), elle sert a contenir les infos de tout les prédateurs (sa pos x et y et s'il est en fuite, grace à __repr__))
+https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/blob/main_V2/predateur.py (dans la classe prédateur : liste_predateurs  (ligne 6), elle sert a contenir les infos de tout les prédateurs (sa pos x et y et s'il est en fuite, grace à __repr__)
 
 ### 6. Séance 2 — Exception
 *Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.*  
