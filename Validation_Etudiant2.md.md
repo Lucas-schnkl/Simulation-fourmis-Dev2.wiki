@@ -118,13 +118,25 @@ testes pour fourmis.py
 *Expliquer votre apport dans le projet :*  
 Ce que j'ai apporté au projet :
 
-En pratique :
+- *Développement du Cœur de Simulation* : J'ai implémenté la logique comportementale principale des agents :
 
-Je me suis occupé de rendre le code plus propre et plus efficace, notamment en utilisant des outils comme filter et map pour gérer l'affichage des fourmis et des sources de nourriture sans alourdir le programme.
+Création de la classe parente Fourmis et ses dérivées (Reine, Soldat).
 
-J'ai aussi ajouté des contrôles de vitesse dans l'interface (via des fonctions lambda) pour que l'utilisateur puisse accélérer ou ralentir la simulation selon ses besoins.
+Développement des algorithmes de déplacement, d'exploration et de retour au nid.
 
-Pour garantir que tout fonctionne bien, j'ai mis en place des tests unitaires qui vérifient que les fourmis ne sortent pas de la carte et qu'elles déposent correctement les ressources au nid.
+Développement et suite de l'affichage sur tkinter
+
+- *Optimisation technique (Séance 2)* : J'ai cherché à rendre le code plus performant en utilisant des concepts avancés :
+
+Générateurs (yield) : Pour itérer efficacement sur les sources actives sans créer de listes inutiles en mémoire.
+
+Programmation fonctionnelle (filter, map) : Pour optimiser la boucle de rendu graphique en filtrant les entités vivantes de manière concise.
+
+Fonctions Lambda : Pour dynamiser l'interface utilisateur (boutons de contrôle de vitesse) sans alourdir le code avec des fonctions wrapper.
+
+- *Fiabilité et Qualité* : 
+
+J'ai assuré la robustesse du programme en intégrant la gestion des exceptions (pour éviter les crashs lors des calculs de mouvement) et en rédigeant des tests unitaires critiques pour valider les limites de la grille.
 
 Dans l’organisation :
 
@@ -139,7 +151,7 @@ Format de noms de commits : J'ai utilisé des noms courts et directs qui expliqu
 
 Nombre de commits : J'ai pris l'habitude de faire des commits fréquents pour sauvegarder chaque petite avancée et pouvoir revenir en arrière facilement en cas de problème.
 
-Utilisation de branches : Pour le moment, tout est centralisé sur la branche principale (main_V2), mais le projet est découpé en plusieurs fichiers bien distincts, ce qui nous permettra de créer des branches séparées si on veut tester des fonctionnalités risquées sans tout casser.
+Utilisation de branches : Pour le moment, tout est centralisé sur la branche principale (main_V2), mais le projet est découpé en plusieurs fichiers bien distincts.
 
 ---
 
