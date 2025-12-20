@@ -66,6 +66,7 @@ sur les fonctions déplacement des fourmis
 
 ### 8. Séance 3 — Spécifications et tests unitaires
 *Deux spécifications bien rédigées.*  
+https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/commit/8bbbb7163e5d989b7e3890950b6f7e1ece49ee25 sur les fonction se_deplacer et retourner_au_nid
 *Deux tests unitaires pertinents.*  
 testes pour fourmis.py
 (https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/commit/5779ec21863f7575c0befbcbbc88221cadc460f5)
