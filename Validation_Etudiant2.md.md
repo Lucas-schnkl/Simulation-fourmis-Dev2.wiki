@@ -43,12 +43,12 @@ je me suis occupé de la classe fourmis et prédatuers
 ### 3. Séance 1 — Base OO
 *Principes orienté-objet : définir, instancier et utiliser.*  
 fourmis.py => la classe Fourmis, reine et soldat
-https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/blob/main/fourmis.py
+https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/blob/main_V2/fourmis.py
 
 ### 4. Séance 2 — @property
 *@property : utilisation des getters et setters.*  
-(https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/blob/main/fourmis.py)
-ligne 13
+(https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/blob/main_V2/fourmis.py)
+ligne 19
 
 ### 5. Séance 2 — Containers
 *Structures de données en Python (listes, dictionnaires, ensembles, tuples…).*  
