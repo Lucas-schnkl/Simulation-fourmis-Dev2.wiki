@@ -25,6 +25,7 @@ Le cahier des charges a été fait en groupe mais je me suis concentré sur les 
 *(Contenu et qualité suffisants.)*
 
 On a fait la plupart en groupe mais j'ai surtout participé aux classes SourceNourriture, Environnement et Nid
+<img width="1013" height="1262" alt="image" src="https://github.com/user-attachments/assets/c80254aa-f7b2-49f4-9b34-fa610f636d53" />
 
 ---
 
@@ -32,7 +33,8 @@ On a fait la plupart en groupe mais j'ai surtout participé aux classes SourceNo
 
 ### 3. Séance 1 — Base OO
 *Principes orienté-objet : définir, instancier et utiliser.*  
-https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/commit/f36a5dcc7e5c53e278ffa253d4bc3a105e533950
+* https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/commit/f36a5dcc7e5c53e278ffa253d4bc3a105e533950 (constructeur ligne 7)
+* https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/commit/24d1835e6f40da2e047daf9835028011221af728 Instanciation dans "fonctions_utilitaires" ligne 25 (pas mon commit)
 
 ### 4. Séance 2 — @property
 *@property : utilisation des getters et setters.*  
@@ -50,7 +52,10 @@ https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/commit/b7cb333ae8d2066be
 
 ### 6. Séance 2 — Exception
 *Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.*  
-https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/commit/fb420bbdb27d2e36b41fec15e7e846ef7876e0e1
+* https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/commit/8b6164962477ebf22a2115e017a2c78dc9315848 (Création exception ligne 186)
+* https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/commit/582191106e6f4369d34c0019a347458966057dbf (raise l'erreur ligne 167 et catch ligne 203)
+Cette exception permet de déclencher une erreur si le nid n'existe pas
+
 
 ### 7. Séance 2 — Avancé
 *Utilisation d’au moins trois fonctionnalités parmi :*  
@@ -59,8 +64,10 @@ https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/commit/fb420bbdb27d2e36b
 - *fonctions lambda*  
 - *générateurs (hors property)*  
 - *décorateurs*  
-https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/commit/933ef70284331999a94c592ee817a8f89dcf0fb5 (lambda et filter lignes 47 et 51)
-https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/commit/fb420bbdb27d2e36b41fec15e7e846ef7876e0e1 (lambda lignes 6 et 125)
+
+* https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/commit/11ad131008cee90919e0085a295c0340307f798e (lambda et filter lignes 133, filtre les sources non vides pour ne garder que celles-là dans la liste)
+* https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/commit/fb420bbdb27d2e36b41fec15e7e846ef7876e0e1 (lambda lignes 6 et 125, permet de remettre les phéromones à 0 si on elles tombent en dessous de 0)
+* https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/commit/c0a876bff0e62304e61552678e63cc522114246c (générateur ligne 155, permet de récupérer les prédateurs qui ne sont pas en fuite)
 
 ---
 
@@ -69,7 +76,8 @@ https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/commit/fb420bbdb27d2e36b
 ### 8. Séance 3 — Spécifications et tests unitaires
 *Deux spécifications bien rédigées.*  
 *Deux tests unitaires pertinents.*  
-https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/commit/f6ce09d4ee91bd5052f0e54da3879ec74ee32460 (TestNid et TestEnvironnement)
+* https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/commit/45f47968654aaf821dd0d09f0bd9438fd427026d (pre post lignes 41 à 57 et 82 à 98)
+* https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/commit/f6ce09d4ee91bd5052f0e54da3879ec74ee32460 (TestNid lignes 82 à 107 et TestEnvironnement lignes 110 à 152)
 
 ---
 
