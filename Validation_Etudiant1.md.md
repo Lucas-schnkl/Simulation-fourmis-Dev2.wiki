@@ -60,6 +60,7 @@ https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/blob/main_V2/fonctions_u
   *→ https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/blob/main_V2/environnement.py (fonction fourmis_type (ligne 152))*
 - *décorateurs*
 
+(toutes les informations sur le fonctionnement sur dans le code)
 
 ---
 
