@@ -14,6 +14,16 @@
  
   je me suis occupé des parties 4-5-6 seulement le contenu et pas mis au propre 
 
+  4:Fonctionnalités Attendues: 
+    la simulation autour de la gestion des fourmis et du système de phéromones (types, évaporation).
+
+  5:Contraintes techniques et autres:
+    développement vers Python avec une interface graphique Tkinter
+
+  6:Données, stockage et intégration:
+    Temps réel (In-Memory) : Gestion dynamique des positions et états pour l'affichage et les calculs.
+    Archivage (CSV/JSON) : Historique complet et rapports statistiques générés après chaque simulation.
+
 *Les avez-vous relues, complétées et corrigées ?* 
 
   le cahier des charges à été réaliser en groupe en présentiel a 3
@@ -32,13 +42,13 @@ je me suis occupé de la classe fourmis et prédatuers
 
 ### 3. Séance 1 — Base OO
 *Principes orienté-objet : définir, instancier et utiliser.*  
-fourmis.py 
-https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/commit/1b6487035a7c3a1c9d7dc1a237dfda8a97f43aa8
+fourmis.py => la classe Fourmis, reine et soldat
+https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/blob/main/fourmis.py
 
 ### 4. Séance 2 — @property
 *@property : utilisation des getters et setters.*  
-(https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/commit/1b6487035a7c3a1c9d7dc1a237dfda8a97f43aa8)
-ligne 40
+(https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/blob/main/fourmis.py)
+ligne 13
 
 ### 5. Séance 2 — Containers
 *Structures de données en Python (listes, dictionnaires, ensembles, tuples…).*  
@@ -55,10 +65,39 @@ sur les fonctions déplacement des fourmis
 
 ### 7. Séance 2 — Avancé
 *Utilisation d’au moins trois fonctionnalités parmi :*  
-- *filtres et maps*  
-- *fonctions lambda*  
-- *générateurs (hors property)*  
-(https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/commit/792d17572e7935a2e66a6db5e3711a0960217713)
+
+
+- *filtres et maps*: 
+
+    Où ? Dans l'affichage des fourmis [(fonctions_utilitaires.py)](https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/blob/main_V2/fonctions_utilitaires.py). ligne 185
+
+    Le but : Éviter d'écrire des boucles "vides" qui servent juste à trier.
+
+    Explication : Au lieu de faire une boucle for avec un if dedans pour chercher les fourmis vivantes, j'utilise filter. 
+    je lui donne ma liste de fourmis et une condition simple (la lambda), et il me rend directement une liste sans les mortes.
+
+    Avantage : En une seule ligne, j'ai ma liste prête à être comptée et dessinée. C'est plus rapide à lire qu'un bloc de 4 lignes.
+
+- *fonctions lambda*:
+
+   Où ? Dans debut_hud.py (pour les boutons de vitesse). https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/blob/main_V2/debut_hud.py ligne 26
+
+   Le but : Pouvoir donner une valeur (50 ou 100) à la fonction set_vitesse quand on clique.
+
+   Explication : En Python, si j'écris command=fu.set_vitesse(50), l'ordinateur lance la commande tout de suite au démarrage du programme, sans attendre que je clique. Avec lambda: fu.set_vitesse(50), je crée une "enveloppe" qui contient l'ordre. L'ordinateur n'ouvrira cette enveloppe (et ne changera la vitesse) que si je clique sur le bouton.
+
+   Avantage : C'est la seule façon simple de passer des paramètres (comme "50" ou "100") à une fonction quand on clique sur un bouton tkinter.  
+
+- *générateurs (hors property)*: 
+
+   Où ? Dans environnement.py (fonction generateur_sources_actives). https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/blob/main_V2/environnement.py ligne 135
+
+   Le but : Ne traiter que les sources de nourriture utiles sans créer de liste intermédiaire.
+
+   Explication : pour filtrer une liste, crée une nouvelle liste en mémoire contenant tous les éléments gardés. Si on fait ça 60 fois par seconde (à chaque image), ça fait beaucoup de travail inutile. Avec yield, la fonction ne crée aucune liste. Elle met le doigt sur la première source active et dit "Tiens, prends celle-là", puis attend qu'on lui demande la suivante. Elle ne travaille que si on lui demande.
+
+   Avantage : On ne stocke rien en mémoire, on consomme les sources directement pour les dessiner.  
+
 
 ---
 
@@ -69,7 +108,7 @@ sur les fonctions déplacement des fourmis
 https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/commit/8bbbb7163e5d989b7e3890950b6f7e1ece49ee25 sur les fonction se_deplacer et retourner_au_nid
 *Deux tests unitaires pertinents.*  
 testes pour fourmis.py
-(https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/commit/5779ec21863f7575c0befbcbbc88221cadc460f5)
+(https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/commit/5779ec21863f7575c0befbcbbc88221cadc460f5) ligne 41 a 79
 
 ---
 
