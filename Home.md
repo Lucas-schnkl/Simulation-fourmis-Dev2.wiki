@@ -51,6 +51,28 @@ Ce simulateur doit reproduire les mécanismes fondamentaux de la vie d’une col
 
 #### 2.2 EPIC / User stories
 *(+) L’application est découpée en EPIC et User Stories.*
+###  Configuration et lancement de la simulation
+* En tant qu’utilisateur, je veux charger un scénario existant depuis un fichier afin de comparer plusieurs configurations.
+* En tant qu’utilisateur, je veux pouvoir démarrer, mettre en pause, reprendre et arrêter la simulation via l’interface graphique.
+* En tant qu’utilisateur, je veux ajuster la vitesse de la simulation pour observer les comportements à différentes échelles temporelles.
+### Modélisation de la colonie de fourmis
+* En tant que chercheur, je veux que la colonie comporte une reine, des ouvrières, des soldats et des larves avec des rôles distincts.
+* En tant que chercheur, je veux que la reine produise des larves en fonction des ressources disponibles dans le nid.
+* En tant que chercheur, je veux que les larves évoluent vers des ouvrières ou soldats selon les besoins de la colonie.
+### Recherche, collecte et gestion de la nourriture
+* En tant que chercheur, je veux que les ouvrières explorent l’environnement de manière semi-aléatoire.
+* En tant que chercheur, je veux que les ouvrières transportent la nourriture trouvée jusqu’au nid.
+### Système de phéromones
+* En tant que chercheur, je veux que les ouvrières déposent des phéromones de nourriture pour guider les autres.
+* En tant que chercheur, je veux que les soldats diffusent une phéromone de danger lors d’une menace.
+* En tant que chercheur, je veux que les phéromones se diffusent et s’évaporent dans le temps selon des paramètres ajustables.
+### Menaces et défense du nid
+* En tant que chercheur, je veux que des menaces apparaissent aléatoirement selon une fréquence définie.
+### Interface graphique 2D
+* En tant qu’utilisateur, je veux voir une carte 2D avec le nid, les fourmis, la nourriture et les phéromones.
+* En tant qu’utilisateur, je veux que les éléments soient affichés avec des symboles simples et lisibles.
+### Statistiques et rapport automatique
+* En tant que chercheur, je veux obtenir automatiquement un rapport en fin de simulation (CSV ou JSON). 
 
 #### 2.3 Application obtenue
 *(+++) Le résultat répond au besoin (bonus : les dépasse, agréable à utiliser, joli).*
