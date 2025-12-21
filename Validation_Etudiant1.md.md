@@ -71,7 +71,7 @@ https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/blob/main_V2/fonctions_u
 *Deux tests unitaires pertinents.*  
 https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/blob/main_V2/test_unitaires.py (les tests unitaires de la classe "TestSourceNourriture" (ligne 12 → ligne 61))
 
-(les "pre" et "post" sont dans la class SourceNourriture (ligne 2 → 95) https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/blob/main_V2/source_nourriture.py)
+(les "pre" et "post" sont dans la class SourceNourriture (ligne 4 → 95) https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/blob/main_V2/source_nourriture.py)
 
 ---
 
