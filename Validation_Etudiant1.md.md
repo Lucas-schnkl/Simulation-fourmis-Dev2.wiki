@@ -47,7 +47,7 @@ https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/blob/main_V2/predateur.p
 
 ### 6. Séance 2 — Exception
 *Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.*  
-https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/blob/main_V2/fonctions_utilitaires.py (la fonction "recharger" (ligne 83 → 96))
+https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/blob/main_V2/fonctions_utilitaires.py (la fonction "recharger" (ligne 84 → 97))
 
 ### 7. Séance 2 — Avancé
 *Utilisation d’au moins trois fonctionnalités parmi :*  
