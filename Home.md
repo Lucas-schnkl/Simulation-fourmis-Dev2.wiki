@@ -98,20 +98,32 @@ Le programme a majoritairement été réalise sur l'IDE "PyCharm".
 #### 3.3 MVP
 *(+) Un MVP a été réalisé.*
 
+Un premier MVP a été réalisé : https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2/blob/main_V1/main.py
+
 #### 3.4 Interface console
 *(+++) Programme Python interactif avec interface en ligne de commande claire et documentée.*
 
 #### 3.5 Cohérence
 *(+) Le code correspond aux diagrammes de classes.*
 
+Le code du programme correspond au diagramme de classes ci-dessus.
+
 #### 3.6 Interface GUI
 *(+++) Programme Python interactif avec interface graphique claire et ergonomique.*
+
+Le projet possède une interface graphique claire avec 6 bouttons ("start" ,"stop", "vitesse normale", "vitesse x2", "sauvegarde", "recharger").
+<img width="1192" height="820" alt="image" src="https://github.com/user-attachments/assets/79cd9a37-8eb9-4b66-816a-2b5414e4db44" />
+
 
 #### 3.7 Fichiers
 *(++) Manipulation de fichiers.*
 
+Dans ce projet, plusieurs fichiers ont été utilisé (au total 9) avec des importations pour tout lier.
+
 #### 3.8 Qualité
 *(+++) Application de qualité : technique, stable, sans bug.*
+
+L'application ne comporte pas de bug ni de problèmes de performance.
 
 ---
 
