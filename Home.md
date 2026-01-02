@@ -101,10 +101,12 @@ Un premier MVP a été réalisé : https://github.com/Lucas-schnkl/Simulation-fo
 #### 3.4 Interface console
 *(+++) Programme Python interactif avec interface en ligne de commande claire et documentée.*
 
+Le programme affiche en console des évènements important tel que l'ajout de nourriture au nid, les messages d'alerte lorsque le prédateur fuit un soldat, l'épuissement des ressources de nourriture.
+
 #### 3.5 Cohérence
 *(+) Le code correspond aux diagrammes de classes.*
 
-Le code du programme correspond au diagramme de classes ci-dessus.
+Le code du programme respecte le diagramme de classes ci-dessus. On y retrouve, par exemple, la classe principale "Fourmis" et ses filles "Reine", "Ouvrière", "Soldat", "Larve".
 
 #### 3.6 Interface GUI
 *(+++) Programme Python interactif avec interface graphique claire et ergonomique.*
@@ -130,8 +132,8 @@ L'application ne comporte pas de bug ni de problèmes de performance.
 #### 4.1 Testing
 *(++) Tests réalisés, politique de tests et code coverage.*
 
-Dans ce projet, les test ont été crée à l'aide de unittest.
-Voici également un image du code coverage : 
+Nos test unitaires ont été mis en place à l'aide de "unittest", le code coverage à été réalisé à l'aide de "coverage.py".
+Voici les résultats du code coverage : 
 <img width="646" height="221" alt="image" src="https://github.com/user-attachments/assets/c4452a1e-1a02-4f33-a944-5e2b1437c966" />
 
 
