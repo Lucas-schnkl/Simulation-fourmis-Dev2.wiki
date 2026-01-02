@@ -151,7 +151,13 @@ Nous avons identifier les besoins du projet (élements dans la simulation comme 
 
 3. *Design*  
 4. *Développement*  
+
+Le projet a été développé en Python 3.13 en utilisant l'orienté objet.
+
 5. *Testing*  
+
+Les fonctionnalités ont été testé à l'aide de tests unitaires et une analyse de la couverture à été effectuée. 
+
 6. *Déploiement*  
 7. *Maintenance*  
 8. *Évaluation*
