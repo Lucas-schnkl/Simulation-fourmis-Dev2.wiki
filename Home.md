@@ -138,8 +138,14 @@ L'application ne comporte pas de bug ni de problèmes de performance.
 
 #### 5.1 Projet
 *(++) Lister ce que vous avez réalisé ou non pour chacune des étapes d’un projet informatique :*  
-1. *Analyse*  
+1. *Analyse*
+
+Nous avons identifier les besoins du projet (élements dans la simulation comme la nourriture, les rôles des fourmis, ...) et ses limites (2D, interface avec tkinter, quantité de fourmis, ...)
+  
 2. *Planning*  
+
+
+
 3. *Design*  
 4. *Développement*  
 5. *Testing*  
