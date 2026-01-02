@@ -149,4 +149,4 @@ L'application ne comporte pas de bug ni de problèmes de performance.
 
 ---
 
-*Dernière mise à jour : [date]*
+*Dernière mise à jour : 02-01-2026*
