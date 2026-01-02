@@ -149,8 +149,6 @@ Nous avons identifier les besoins du projet (élements dans la simulation comme 
   
 2. *Planning*  
 
-
-
 3. *Design*  
 4. *Développement*  
 5. *Testing*  
