@@ -88,6 +88,8 @@ Le résultat répond au besoin du client, le programme simule une colonie de fou
 #### 3.1 Bonnes pratiques
 *(+) Respect des bonnes pratiques : choix des variables, style PEP8, structures de contrôle claires, mise en page…*
 
+Le programme utilise l'orienté objet et respecte le style PEP8.
+
 #### 3.2 IDE et Linter
 *(+) Utilisation d’un IDE avec un linter adéquatement configuré.*
 
