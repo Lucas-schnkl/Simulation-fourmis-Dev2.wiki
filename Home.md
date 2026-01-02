@@ -93,6 +93,8 @@ Le programme utilise l'orienté objet et respecte le style PEP8.
 #### 3.2 IDE et Linter
 *(+) Utilisation d’un IDE avec un linter adéquatement configuré.*
 
+Le programme a majoritairement été réalise sur l'IDE "PyCharm".
+
 #### 3.3 MVP
 *(+) Un MVP a été réalisé.*
 
