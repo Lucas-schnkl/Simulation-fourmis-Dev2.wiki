@@ -118,7 +118,7 @@ Le projet possède une interface graphique claire avec 6 bouttons ("start" ,"sto
 #### 3.7 Fichiers
 *(++) Manipulation de fichiers.*
 
-Dans ce projet, plusieurs fichiers ont été utilisé (au total 9) avec des importations pour tout lier.
+Dans ce projet, plusieurs fichiers ont été utilisé (au total 9) avec des importations pour tout lier. La simulation permet également de sauvegarder et de charger des données à l'aide de fichiers JSON. De plus, l'application crée automatiquement un rapport de statistiques dans un format JSON ou CSV.
 
 #### 3.8 Qualité
 *(+++) Application de qualité : technique, stable, sans bug.*
