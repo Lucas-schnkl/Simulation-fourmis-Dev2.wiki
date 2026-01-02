@@ -79,8 +79,6 @@ Ce simulateur doit reproduire les mécanismes fondamentaux de la vie d’une col
 
 Le résultat répond au besoin du client, le programme simule une colonie de fourmis avec différents rôles (ouvrière, soldat, reine, larve) dans une interface simple. La simulation nous montre des fourmis se déplacer aléatoirement pour chercher et ramener de la nourriture, tout en laissant des phéromones. Il y a également un système de prédateur qui s'attaque aux fourmis.
 
-(mettre lien vers projet)
-
 ---
 
 ### 3. Écrire une application Python en suivant les bonnes pratiques de programmation
