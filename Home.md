@@ -132,6 +132,11 @@ L'application ne comporte pas de bug ni de problèmes de performance.
 #### 4.1 Testing
 *(++) Tests réalisés, politique de tests et code coverage.*
 
+Dans ce projet, les test ont été crée à l'aide de unittest.
+Voici également un image du code coverage : 
+<img width="646" height="221" alt="image" src="https://github.com/user-attachments/assets/c4452a1e-1a02-4f33-a944-5e2b1437c966" />
+
+
 ---
 
 ### 5. Comprendre et participer à l’organisation d’un projet informatique
